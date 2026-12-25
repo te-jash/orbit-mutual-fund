@@ -1,0 +1,202 @@
+[
+  {
+    "transactionId": "TXN26111901",
+    "schemeCode": "S201",
+    "schemeName": "Orbit Short Duration Fund - Direct Plan - Growth",
+    "folioNumber": "2048912345",
+    "transactionType": "PURCHASE",
+    "transactionDate": "2026-11-19",
+    "amount": 10000.00,
+    "status": "PENDING"
+  },
+  {
+    "transactionId": "TXN26111604",
+    "schemeCode": "S101",
+    "schemeName": "Orbit Large Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-11-16",
+    "amount": 5000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26110509",
+    "schemeCode": "S102",
+    "schemeName": "Orbit Flexi Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-11-05",
+    "amount": 3000.00,
+    "status": "FAILED"
+  },
+  {
+    "transactionId": "TXN26102503",
+    "schemeCode": "S301",
+    "schemeName": "Orbit Balanced Advantage Fund - Direct Plan - Growth",
+    "folioNumber": "2048912345",
+    "transactionType": "SIP",
+    "transactionDate": "2026-10-25",
+    "amount": 2000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26101502",
+    "schemeCode": "S101",
+    "schemeName": "Orbit Large Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-10-15",
+    "amount": 5000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26101008",
+    "schemeCode": "S102",
+    "schemeName": "Orbit Flexi Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SWITCH_IN",
+    "transactionDate": "2026-10-10",
+    "amount": 15000.00,
+    "status": "PENDING"
+  },
+  {
+    "transactionId": "TXN26101007",
+    "schemeCode": "S201",
+    "schemeName": "Orbit Short Duration Fund - Direct Plan - Growth",
+    "folioNumber": "2048912345",
+    "transactionType": "SWITCH_OUT",
+    "transactionDate": "2026-10-10",
+    "amount": 15000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26100501",
+    "schemeCode": "S102",
+    "schemeName": "Orbit Flexi Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-10-05",
+    "amount": 3000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26092504",
+    "schemeCode": "S301",
+    "schemeName": "Orbit Balanced Advantage Fund - Direct Plan - Growth",
+    "folioNumber": "2048912345",
+    "transactionType": "SIP",
+    "transactionDate": "2026-09-25",
+    "amount": 2000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26091806",
+    "schemeCode": "S201",
+    "schemeName": "Orbit Short Duration Fund - Direct Plan - Growth",
+    "folioNumber": "2048912345",
+    "transactionType": "REDEMPTION",
+    "transactionDate": "2026-09-18",
+    "amount": 8000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26091502",
+    "schemeCode": "S101",
+    "schemeName": "Orbit Large Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-09-15",
+    "amount": 5000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26090501",
+    "schemeCode": "S102",
+    "schemeName": "Orbit Flexi Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-09-05",
+    "amount": 3000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26082504",
+    "schemeCode": "S301",
+    "schemeName": "Orbit Balanced Advantage Fund - Direct Plan - Growth",
+    "folioNumber": "2048912345",
+    "transactionType": "SIP",
+    "transactionDate": "2026-08-25",
+    "amount": 2000.00,
+    "status": "FAILED"
+  },
+  {
+    "transactionId": "TXN26081503",
+    "schemeCode": "S101",
+    "schemeName": "Orbit Large Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-08-15",
+    "amount": 5000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26081002",
+    "schemeCode": "S101",
+    "schemeName": "Orbit Large Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "PURCHASE",
+    "transactionDate": "2026-08-10",
+    "amount": 25000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26080501",
+    "schemeCode": "S102",
+    "schemeName": "Orbit Flexi Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-08-05",
+    "amount": 3000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26072504",
+    "schemeCode": "S301",
+    "schemeName": "Orbit Balanced Advantage Fund - Direct Plan - Growth",
+    "folioNumber": "2048912345",
+    "transactionType": "SIP",
+    "transactionDate": "2026-07-25",
+    "amount": 2000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26071502",
+    "schemeCode": "S101",
+    "schemeName": "Orbit Large Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-07-15",
+    "amount": 5000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26070501",
+    "schemeCode": "S102",
+    "schemeName": "Orbit Flexi Cap Fund - Direct Plan - Growth",
+    "folioNumber": "1023456789",
+    "transactionType": "SIP",
+    "transactionDate": "2026-07-05",
+    "amount": 3000.00,
+    "status": "SUCCESS"
+  },
+  {
+    "transactionId": "TXN26062503",
+    "schemeCode": "S301",
+    "schemeName": "Orbit Balanced Advantage Fund - Direct Plan - Growth",
+    "folioNumber": "2048912345",
+    "transactionType": "SIP",
+    "transactionDate": "2026-06-25",
+    "amount": 2000.00,
+    "status": "SUCCESS"
+  }
+]

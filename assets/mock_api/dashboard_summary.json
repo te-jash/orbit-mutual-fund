@@ -1,0 +1,52 @@
+{
+  "investor": {
+    "investorId": "INV100245",
+    "name": "Demo Investor"
+  },
+  "asOnDate": "2026-11-20",
+  "portfolioSummary": {
+    "currentValue": 510273.22,
+    "investedAmount": 445000.00,
+    "returns": 65273.22,
+    "absoluteReturnPercent": 14.67,
+    "schemeCount": 4,
+    "folioCount": 2
+  },
+  "performance": {
+    "period": "1Y",
+    "points": [
+      { "date": "2025-12-20", "investedAmount": 335000.00, "currentValue": 348210.40 },
+      { "date": "2026-01-20", "investedAmount": 345000.00, "currentValue": 361845.15 },
+      { "date": "2026-02-20", "investedAmount": 355000.00, "currentValue": 368420.00 },
+      { "date": "2026-03-20", "investedAmount": 365000.00, "currentValue": 389105.75 },
+      { "date": "2026-04-20", "investedAmount": 375000.00, "currentValue": 401230.60 },
+      { "date": "2026-05-20", "investedAmount": 385000.00, "currentValue": 412890.10 },
+      { "date": "2026-06-20", "investedAmount": 395000.00, "currentValue": 428640.35 },
+      { "date": "2026-07-20", "investedAmount": 405000.00, "currentValue": 441920.80 },
+      { "date": "2026-08-20", "investedAmount": 415000.00, "currentValue": 462115.45 },
+      { "date": "2026-09-20", "investedAmount": 425000.00, "currentValue": 476380.20 },
+      { "date": "2026-10-20", "investedAmount": 435000.00, "currentValue": 491540.90 },
+      { "date": "2026-11-20", "investedAmount": 445000.00, "currentValue": 510273.22 }
+    ]
+  },
+  "assetAllocation": [
+    {
+      "category": "EQUITY",
+      "label": "Equity",
+      "currentValue": 323468.27,
+      "percentage": 63.39
+    },
+    {
+      "category": "DEBT",
+      "label": "Debt",
+      "currentValue": 100013.55,
+      "percentage": 19.60
+    },
+    {
+      "category": "HYBRID",
+      "label": "Hybrid",
+      "currentValue": 86791.40,
+      "percentage": 17.01
+    }
+  ]
+}

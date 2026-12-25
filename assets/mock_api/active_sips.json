@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "activeSipCount": 3,
+    "totalMonthlyAmount": 10000.00
+  },
+  "sips": [
+    {
+      "sipId": "SIP000915",
+      "schemeCode": "S301",
+      "schemeName": "Orbit Balanced Advantage Fund - Direct Plan - Growth",
+      "folioNumber": "2048912345",
+      "amount": 2000.00,
+      "frequency": "MONTHLY",
+      "startDate": "2025-02-25",
+      "endDate": "2030-01-25",
+      "nextInstalmentDate": "2026-11-25",
+      "instalmentsPaid": 21,
+      "totalInstalments": 60,
+      "status": "ACTIVE"
+    },
+    {
+      "sipId": "SIP000842",
+      "schemeCode": "S102",
+      "schemeName": "Orbit Flexi Cap Fund - Direct Plan - Growth",
+      "folioNumber": "1023456789",
+      "amount": 3000.00,
+      "frequency": "MONTHLY",
+      "startDate": "2024-06-05",
+      "endDate": "2029-05-05",
+      "nextInstalmentDate": "2026-12-05",
+      "instalmentsPaid": 30,
+      "totalInstalments": 60,
+      "status": "ACTIVE"
+    },
+    {
+      "sipId": "SIP000781",
+      "schemeCode": "S101",
+      "schemeName": "Orbit Large Cap Fund - Direct Plan - Growth",
+      "folioNumber": "1023456789",
+      "amount": 5000.00,
+      "frequency": "MONTHLY",
+      "startDate": "2024-01-15",
+      "endDate": "2029-12-15",
+      "nextInstalmentDate": "2026-12-15",
+      "instalmentsPaid": 35,
+      "totalInstalments": 72,
+      "status": "ACTIVE"
+    }
+  ]
+}

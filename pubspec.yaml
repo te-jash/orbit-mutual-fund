@@ -1,0 +1,48 @@
+name: orbit_mutual_fund
+description: Personal Investment Tracker - Orbit Mutual Fund (Flutter Clean Architecture + BLoC/Cubit).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management (mandatory: flutter_bloc only)
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  bloc_concurrency: ^0.2.5
+  equatable: ^2.0.5
+
+  # Navigation & DI
+  go_router: ^14.6.2
+  get_it: ^8.0.2
+
+  # Networking
+  dio: ^5.7.0
+
+  # Charts
+  fl_chart: ^0.69.2
+
+  # Encrypted offline persistence & secure token storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_secure_storage: ^9.2.2
+
+  # Formatting
+  intl: ^0.19.0
+  material_ui: ^0.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/mock_api/

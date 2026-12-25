@@ -1,0 +1,165 @@
+{
+  "S101_1023456789": {
+    "schemeCode": "S101",
+    "schemeName": "Orbit Large Cap Fund - Direct Plan - Growth",
+    "category": "EQUITY",
+    "subCategory": "Large Cap",
+    "plan": "DIRECT",
+    "option": "GROWTH",
+    "riskLevel": "VERY_HIGH",
+    "holding": {
+      "folioNumber": "1023456789",
+      "units": 1785.432,
+      "averageNav": 84.0133,
+      "currentNav": 102.4567,
+      "navDate": "2026-11-20",
+      "investedAmount": 150000.00,
+      "currentValue": 182929.47,
+      "returns": 32929.47,
+      "absoluteReturnPercent": 21.95
+    },
+    "fundInfo": {
+      "benchmark": "NIFTY 100 TRI",
+      "fundManager": "Neha Kulkarni",
+      "expenseRatioPercent": 0.68,
+      "exitLoad": "1% if redeemed within 365 days of allotment; Nil thereafter.",
+      "minSipAmount": 500.00,
+      "minLumpsumAmount": 1000.00
+    },
+    "activeSip": {
+      "sipId": "SIP000781",
+      "amount": 5000.00,
+      "frequency": "MONTHLY",
+      "nextInstalmentDate": "2026-12-15"
+    },
+    "navHistory": [
+      { "date": "2026-06-20", "nav": 94.1200 },
+      { "date": "2026-07-20", "nav": 95.8450 },
+      { "date": "2026-08-20", "nav": 97.6300 },
+      { "date": "2026-09-20", "nav": 99.1040 },
+      { "date": "2026-10-20", "nav": 100.8920 },
+      { "date": "2026-11-20", "nav": 102.4567 }
+    ]
+  },
+  "S102_1023456789": {
+    "schemeCode": "S102",
+    "schemeName": "Orbit Flexi Cap Fund - Direct Plan - Growth",
+    "category": "EQUITY",
+    "subCategory": "Flexi Cap",
+    "plan": "DIRECT",
+    "option": "GROWTH",
+    "riskLevel": "VERY_HIGH",
+    "holding": {
+      "folioNumber": "1023456789",
+      "units": 1791.997,
+      "averageNav": 66.9644,
+      "currentNav": 78.4258,
+      "navDate": "2026-11-20",
+      "investedAmount": 120000.00,
+      "currentValue": 140538.80,
+      "returns": 20538.80,
+      "absoluteReturnPercent": 17.12
+    },
+    "fundInfo": {
+      "benchmark": "NIFTY 500 TRI",
+      "fundManager": "Rohan Deshmukh",
+      "expenseRatioPercent": 0.74,
+      "exitLoad": "1% if redeemed within 365 days; Nil thereafter.",
+      "minSipAmount": 500.00,
+      "minLumpsumAmount": 1000.00
+    },
+    "activeSip": {
+      "sipId": "SIP000842",
+      "amount": 3000.00,
+      "frequency": "MONTHLY",
+      "nextInstalmentDate": "2026-12-05"
+    },
+    "navHistory": [
+      { "date": "2026-06-20", "nav": 71.2400 },
+      { "date": "2026-07-20", "nav": 72.9800 },
+      { "date": "2026-08-20", "nav": 74.5100 },
+      { "date": "2026-09-20", "nav": 75.8900 },
+      { "date": "2026-10-20", "nav": 77.1200 },
+      { "date": "2026-11-20", "nav": 78.4258 }
+    ]
+  },
+  "S201_2048912345": {
+    "schemeCode": "S201",
+    "schemeName": "Orbit Short Duration Fund - Direct Plan - Growth",
+    "category": "DEBT",
+    "subCategory": "Short Duration",
+    "plan": "DIRECT",
+    "option": "GROWTH",
+    "riskLevel": "MODERATE",
+    "holding": {
+      "folioNumber": "2048912345",
+      "units": 3180.081,
+      "averageNav": 29.8735,
+      "currentNav": 31.4500,
+      "navDate": "2026-11-20",
+      "investedAmount": 95000.00,
+      "currentValue": 100013.55,
+      "returns": 5013.55,
+      "absoluteReturnPercent": 5.28
+    },
+    "fundInfo": {
+      "benchmark": "CRISIL Short Duration Debt A-II Index",
+      "fundManager": "Ananya Iyer",
+      "expenseRatioPercent": 0.35,
+      "exitLoad": "Nil",
+      "minSipAmount": 1000.00,
+      "minLumpsumAmount": 5000.00
+    },
+    "activeSip": null,
+    "navHistory": [
+      { "date": "2026-06-20", "nav": 30.5200 },
+      { "date": "2026-07-20", "nav": 30.7100 },
+      { "date": "2026-08-20", "nav": 30.9050 },
+      { "date": "2026-09-20", "nav": 31.0800 },
+      { "date": "2026-10-20", "nav": 31.2650 },
+      { "date": "2026-11-20", "nav": 31.4500 }
+    ]
+  },
+  "S301_2048912345": {
+    "schemeCode": "S301",
+    "schemeName": "Orbit Balanced Advantage Fund - Direct Plan - Growth",
+    "category": "HYBRID",
+    "subCategory": "Balanced Advantage",
+    "plan": "DIRECT",
+    "option": "GROWTH",
+    "riskLevel": "HIGH",
+    "holding": {
+      "folioNumber": "2048912345",
+      "units": 2450.025,
+      "averageNav": 32.6527,
+      "currentNav": 35.4247,
+      "navDate": "2026-11-20",
+      "investedAmount": 80000.00,
+      "currentValue": 86791.40,
+      "returns": 6791.40,
+      "absoluteReturnPercent": 8.49
+    },
+    "fundInfo": {
+      "benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+      "fundManager": "Vikramaditya Rao",
+      "expenseRatioPercent": 0.62,
+      "exitLoad": "1% if redeemed above 10% units within 12 months; Nil thereafter.",
+      "minSipAmount": 500.00,
+      "minLumpsumAmount": 1000.00
+    },
+    "activeSip": {
+      "sipId": "SIP000915",
+      "amount": 2000.00,
+      "frequency": "MONTHLY",
+      "nextInstalmentDate": "2026-11-25"
+    },
+    "navHistory": [
+      { "date": "2026-06-20", "nav": 33.6100 },
+      { "date": "2026-07-20", "nav": 33.9800 },
+      { "date": "2026-08-20", "nav": 34.4200 },
+      { "date": "2026-09-20", "nav": 34.7600 },
+      { "date": "2026-10-20", "nav": 35.0950 },
+      { "date": "2026-11-20", "nav": 35.4247 }
+    ]
+  }
+}
